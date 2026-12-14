@@ -1,0 +1,5 @@
+{
+  "name": "waxog",
+  "version": "0.1.0",
+  "description": "waxog - ordinal date for dates and durations, in TypeScript"
+}
